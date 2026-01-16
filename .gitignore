@@ -1,0 +1,43 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.eggs/
+dist/
+build/
+
+# ===== Virtual env =====
+venv/
+.env
+.env.*
+.venv/
+
+# ===== FastAPI / Uvicorn =====
+*.log
+
+# ===== Redis =====
+dump.rdb
+
+# ===== Databases =====
+*.sqlite3
+*.db
+
+# ===== IDE =====
+.vscode/
+.idea/
+*.iml
+
+# ===== OS =====
+.DS_Store
+Thumbs.db
+
+# ===== Tests / coverage =====
+.coverage
+htmlcov/
+.pytest_cache/
+
+# ===== Migrations =====
+alembic/versions/__pycache__/
